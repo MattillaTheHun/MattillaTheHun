@@ -3,7 +3,7 @@
 Chemical engineer and Michigan Ross MBA candidate (Tauber Institute for Global Operations).
 Before Ross, I spent 9 years taking new process technology from lab to plant at Kraft Heinz, an agtech startup and Clorox, including optimizing the drying operation at a Wyoming bentonite mine.
 
-I build **digital twins for fun**: small simulations that turn messy real-world data into an operating decision.
+I build **digital twins and AI agents for fun**: small projects that turn messy real-world data into an operating decision.
 
 | Project | The question | What it found |
 |---|---|---|
